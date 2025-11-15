@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MyApplication</string>
+    <string name="screen_2_text">Success sign in!</string>
+    <string name="screen_2_back_to_1">Back to sign in</string>
+    <string name="todo">TODO</string>
+    <string name="login_text">Login</string>
+    <string name="password_text">Password</string>
+    <string name="next_text">Next</string>
+</resources>
