@@ -23,8 +23,15 @@
         android:label="Second Screen"
         tools:layout="@layout/fragment_second">
         <action
-            android:id="@+id/action_secondFragment_to_firstFragment"
-            app:destination="@id/firstFragment" />
+            android:id="@+id/action_secondFragment_to_listFragment"
+            app:destination="@id/listFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/listFragment"
+        android:name="com.example.myapplication.FragmentList"
+        android:label="Second Screen"
+        tools:layout="@layout/fragment_recycler_view">
     </fragment>
 
 </navigation>
