@@ -52,24 +52,19 @@ class FragmentList : Fragment() {
                 image = android.R.drawable.ic_dialog_email
             ),
             Item(
-                title = "UX Designer",
-                subtitle = "Дизайнер пользовательских интерфейсов",
-                image = android.R.drawable.ic_dialog_info
-            ),
-            Item(
                 title = "Product Manager",
                 subtitle = "Менеджер продукта",
                 image = android.R.drawable.ic_dialog_map
             ),
             Item(
-                title = "QA Engineer",
-                subtitle = "Инженер по тестированию",
-                image = android.R.drawable.ic_dialog_alert
-            ),
-            Item(
                 title = "Backend Developer",
                 subtitle = "Серверный разработчик",
                 image = android.R.drawable.ic_dialog_dialer
+            ),
+            Item(
+                title = "QA Engineer",
+                subtitle = "Инженер по тестированию",
+                image = android.R.drawable.ic_dialog_alert
             ),
             Item(
                 title = "Data Scientist",

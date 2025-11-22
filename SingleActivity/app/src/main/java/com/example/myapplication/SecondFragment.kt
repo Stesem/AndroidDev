@@ -14,7 +14,7 @@ class SecondFragment : Fragment(R.layout.fragment_second) {
         val btnBack = view.findViewById<Button>(R.id.btnBack)
 
         btnBack.setOnClickListener {
-            findNavController().popBackStack()
+            findNavController().navigate(R.id.action_secondFragment_to_listFragment)
         }
     }
 }
